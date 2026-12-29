@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "command": "/usr/local/bin/tokenade hookwrap-pretool",
+        "matcher": "Shell|Read"
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": "/usr/local/bin/tokenade hookwrap-cursor-mcp-post"
+      }
+    ]
+  }
+}
