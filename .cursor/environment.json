@@ -1,4 +1,4 @@
 {
-  "install": "",
+  "install": "[ ! -d '/agent/repos/kabeiroi' ] || cd '/agent/repos/kabeiroi' || exit $?\nbash .cursor/install-tokenade.sh",
   "start": ""
 }
