@@ -63,13 +63,11 @@ if [ ! -f "${HOME}/.cursor/hooks.json" ]; then
   exit 1
 fi
 
-# Cloud Agents load project hooks from each repository, not ~/.cursor/hooks.json.
-for repo in /agent/repos/kabeiroi /agent/repos/kabeiroi.specs; do
-  if [ ! -f "${repo}/.cursor/hooks.json" ]; then
-    echo "missing Cloud Agent project hooks at ${repo}/.cursor/hooks.json" >&2
-    exit 1
-  fi
-done
+# Cloud Agents load project hooks from the repository, not ~/.cursor/hooks.json.
+if [ ! -f ".cursor/hooks.json" ]; then
+  echo "missing Cloud Agent project hooks at .cursor/hooks.json" >&2
+  exit 1
+fi
 
 tokenade healthcheck
 
