@@ -1,4 +1,5 @@
 {
-  "install": "bash .cursor/install-toolchains.sh\nbash .cursor/install-tokenade.sh",
-  "start": ""
+  "repositoryDependencies": ["github.com/zhmachenkov-d/kabeiroi.specs"],
+  "install": "bash .cursor/install-toolchains.sh\nbash .cursor/install-tokenade.sh\nbash .cursor/clone-specs.sh",
+  "start": "bash .cursor/clone-specs.sh"
 }
