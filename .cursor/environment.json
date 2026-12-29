@@ -1,4 +1,4 @@
 {
-  "install": "[ ! -d '/agent/repos/kabeiroi' ] || cd '/agent/repos/kabeiroi' || exit $?\nbash .cursor/install-toolchains.sh\nbash .cursor/install-tokenade.sh",
+  "install": "bash .cursor/install-toolchains.sh\nbash .cursor/install-tokenade.sh",
   "start": ""
 }
