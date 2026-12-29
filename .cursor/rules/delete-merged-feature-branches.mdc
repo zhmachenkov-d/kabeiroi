@@ -1,0 +1,29 @@
+---
+description: Delete a feature branch locally and on the remote after its pull request is merged
+alwaysApply: true
+---
+
+# Delete Merged Feature Branches
+
+After a pull request is merged, delete that feature branch both locally and on the remote. Leave `main` in place.
+
+Delete a branch only when its pull request is merged and the branch has no remaining unmerged work.
+
+Then:
+
+1. Switch off the merged branch, usually to `main`.
+2. Update `main` from the remote.
+3. Delete the remote branch.
+4. Delete the local branch.
+5. Confirm the branch is gone locally and on the remote.
+
+Example, after `feat/karpathy-coding-guidelines` is merged:
+
+```
+git checkout main
+git pull origin main
+git push origin --delete feat/karpathy-coding-guidelines
+git branch -d feat/karpathy-coding-guidelines
+```
+
+Do not delete an unmerged branch, and do not delete `main`.

@@ -1,0 +1,44 @@
+---
+description: Name feature branches with Conventional Commits types from the Conventional Commits 1.0.0 specification
+alwaysApply: true
+---
+
+# Conventional Branch Names
+
+Name every feature branch with a Conventional Commits type from [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/#specification).
+
+Format:
+
+```
+<type>/<short-kebab-description>
+```
+
+Use one of these types:
+
+- `feat` for a new feature
+- `fix` for a bug fix
+- `docs` for documentation only
+- `style` for formatting that does not change behavior
+- `refactor` for a change that neither fixes a bug nor adds a feature
+- `perf` for a performance improvement
+- `test` for adding or correcting tests
+- `build` for build system or dependency changes
+- `ci` for CI configuration
+- `chore` for maintenance that does not fit the types above
+- `revert` for reverting an earlier change
+
+Rules:
+
+- Use lowercase letters, digits, and hyphens only.
+- Keep the description short and specific.
+- Match the branch type to the main purpose of the change.
+- Do not use `main` as a feature branch name.
+
+Examples:
+
+- `feat/karpathy-coding-guidelines`
+- `fix/relative-install-paths`
+- `chore/cloud-agent-toolchain`
+- `docs/agent-instructions`
+
+If one branch mixes several purposes, name it for the primary change. Prefer a separate branch when the purposes are independent.

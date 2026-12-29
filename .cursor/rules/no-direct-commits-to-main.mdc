@@ -1,0 +1,19 @@
+---
+description: Forbid direct commits to main; land every change through a pull request
+alwaysApply: true
+---
+
+# No Direct Commits to Main
+
+`main` changes only through a pull request. Do not commit on `main`, and do not push commits to `main`.
+
+When work requires a commit:
+
+1. Create a feature branch from the latest `main`.
+2. Commit on that feature branch.
+3. Push the feature branch.
+4. Open a pull request into `main`.
+
+Do not merge the pull request unless the user explicitly asks.
+
+Example: a request to add a Cursor rule starts on `feat/add-cursor-rule`, not on `main`. After the commits are pushed, open a pull request from that branch into `main`.
